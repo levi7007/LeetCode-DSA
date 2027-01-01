@@ -6,6 +6,7 @@ Data Structures and Algorithms through LeetCode using C++.
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/levi7007/LeetCode-DSA/tree/master/0035-search-insert-position) |
 | [0136-single-number](https://github.com/levi7007/LeetCode-DSA/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/levi7007/LeetCode-DSA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/levi7007/LeetCode-DSA/tree/master/0268-missing-number) |
@@ -35,6 +36,7 @@ Data Structures and Algorithms through LeetCode using C++.
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/levi7007/LeetCode-DSA/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/levi7007/LeetCode-DSA/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
