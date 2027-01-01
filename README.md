@@ -33,11 +33,13 @@ Data Structures and Algorithms through LeetCode using C++.
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/levi7007/LeetCode-DSA/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/levi7007/LeetCode-DSA/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/levi7007/LeetCode-DSA/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/levi7007/LeetCode-DSA/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/levi7007/LeetCode-DSA/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/levi7007/LeetCode-DSA/tree/master/0704-binary-search) |
 ## Bit Manipulation
@@ -61,4 +63,8 @@ Data Structures and Algorithms through LeetCode using C++.
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/levi7007/LeetCode-DSA/tree/master/0724-find-pivot-index) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/levi7007/LeetCode-DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
