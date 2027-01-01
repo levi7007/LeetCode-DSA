@@ -11,6 +11,7 @@ Data Structures and Algorithms through LeetCode using C++.
 | [0169-majority-element](https://github.com/levi7007/LeetCode-DSA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/levi7007/LeetCode-DSA/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/levi7007/LeetCode-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0704-binary-search](https://github.com/levi7007/LeetCode-DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/levi7007/LeetCode-DSA/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/levi7007/LeetCode-DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
@@ -38,6 +39,7 @@ Data Structures and Algorithms through LeetCode using C++.
 | ------- |
 | [0035-search-insert-position](https://github.com/levi7007/LeetCode-DSA/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/levi7007/LeetCode-DSA/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/levi7007/LeetCode-DSA/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
 | ------- |
